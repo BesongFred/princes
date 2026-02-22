@@ -1,0 +1,219 @@
+timestamp,threat_type,severity,source_ip,affected_system,hostname,user_account,detection_method,status,response_time_minutes,confidence_score,event_count,date,hour,day_of_week,is_internal,is_resolved
+2024-01-01 00:11:00,Port Scan,Low,135.254.78.157,File Server,SRV-MAIL-25,user050,EDR,Detected,62,81,29,2024-01-01,0,Monday,False,False
+2024-01-01 00:26:00,Phishing Attempt,Medium,42.175.116.81,Workstation,WKS-FIN-17,user003,Firewall,False Positive,53,30,34,2024-01-01,0,Monday,False,False
+2024-01-01 00:37:00,Phishing Attempt,Low,81.211.180.133,Workstation,WKS-FIN-03,user015,Antivirus,Blocked,70,70,50,2024-01-01,0,Monday,False,True
+2024-01-01 00:44:00,Port Scan,Low,4.35.46.141,Workstation,WKS-FIN-03,user036,EDR,Detected,103,74,7,2024-01-01,0,Monday,False,False
+2024-01-01 00:44:00,Suspicious Login,Medium,219.35.93.35,DNS Server,SRV-FILE-10,user009,Firewall,False Positive,38,58,38,2024-01-01,0,Monday,False,False
+2024-01-01 01:11:00,Phishing Attempt,Low,150.129.133.219,Email Server,WKS-OPS-19,user020,IDS/IPS,Detected,103,82,37,2024-01-01,1,Monday,False,False
+2024-01-01 01:15:00,Unauthorized Access,High,10.0.16.60,DNS Server,WKS-OPS-01,user012,SIEM,Blocked,27,92,157,2024-01-01,1,Monday,True,True
+2024-01-01 01:23:00,Phishing Attempt,Low,202.112.117.205,Workstation,WKS-FIN-17,root,EDR,Blocked,78,72,50,2024-01-01,1,Monday,False,True
+2024-01-01 01:35:00,Phishing Attempt,Low,205.216.244.241,Email Server,WKS-OPS-20,user028,SIEM,False Positive,45,57,50,2024-01-01,1,Monday,False,False
+2024-01-01 01:42:00,Port Scan,Medium,10.0.9.220,Firewall,SRV-DB-04,user020,EDR,Blocked,17,80,35,2024-01-01,1,Monday,True,True
+2024-01-01 01:50:00,Port Scan,Medium,159.161.252.230,Workstation,WKS-FIN-15,user015,Antivirus,Blocked,18,91,47,2024-01-01,1,Monday,False,True
+2024-01-01 01:57:00,Suspicious Login,Low,197.220.149.153,Workstation,SRV-DB-06,user015,SIEM,Blocked,67,95,26,2024-01-01,1,Monday,False,True
+2024-01-01 02:21:00,Port Scan,Medium,10.0.9.55,DNS Server,SRV-DB-06,user031,EDR,False Positive,18,47,26,2024-01-01,2,Monday,True,False
+2024-01-01 02:23:00,Suspicious Login,Low,10.0.7.133,Firewall,WKS-FIN-03,user028,Log Analysis,False Positive,119,34,49,2024-01-01,2,Monday,True,False
+2024-01-01 02:42:00,Port Scan,Medium,216.74.28.69,Workstation,SRV-MAIL-13,user032,SIEM,Blocked,56,88,13,2024-01-01,2,Monday,False,True
+2024-01-01 02:48:00,Port Scan,Medium,79.176.203.189,Database Server,SRV-DC-18,user050,SIEM,Blocked,35,91,37,2024-01-01,2,Monday,False,True
+2024-01-01 02:48:00,Phishing Attempt,Low,10.0.9.97,Email Server,WKS-OPS-07,user024,Firewall,Detected,54,80,23,2024-01-01,2,Monday,True,False
+2024-01-01 02:55:00,Data Exfiltration,Critical,57.36.6.239,AD Server,SRV-DC-11,user023,EDR,Blocked,14,95,123,2024-01-01,2,Monday,False,True
+2024-01-01 02:59:00,Port Scan,Low,10.0.4.124,VPN Gateway,SRV-MAIL-03,administrator,Antivirus,Blocked,55,91,24,2024-01-01,2,Monday,True,True
+2024-01-01 03:05:00,Port Scan,Medium,10.0.7.133,Database Server,WKS-OPS-18,user004,Antivirus,Blocked,54,99,10,2024-01-01,3,Monday,True,True
+2024-01-01 03:17:00,Suspicious Login,Low,10.0.18.51,DNS Server,WKS-FIN-15,root,IDS/IPS,Blocked,69,84,31,2024-01-01,3,Monday,True,True
+2024-01-01 03:32:00,Phishing Attempt,Low,196.143.203.57,Workstation,WKS-FIN-17,user035,Antivirus,Detected,56,87,34,2024-01-01,3,Monday,False,False
+2024-01-01 03:47:00,Suspicious Login,Low,73.165.209.165,VPN Gateway,WKS-FIN-10,user047,Antivirus,False Positive,118,52,43,2024-01-01,3,Monday,False,False
+2024-01-01 03:52:00,Phishing Attempt,Low,162.49.230.191,Workstation,WKS-FIN-02,user011,IDS/IPS,False Positive,66,36,45,2024-01-01,3,Monday,False,False
+2024-01-01 04:10:00,File Integrity Violation,Medium,10.0.17.3,VPN Gateway,WKS-IT-12,user001,IDS/IPS,Blocked,39,91,18,2024-01-01,4,Monday,True,True
+2024-01-01 04:30:00,SQL Injection,Critical,206.161.209.93,Database Server,SRV-DB-01,user019,Log Analysis,Mitigated,15,90,108,2024-01-01,4,Monday,False,True
+2024-01-01 04:44:00,Privilege Escalation,Critical,144.131.176.6,Workstation,WKS-IT-16,admin,Firewall,Blocked,8,97,162,2024-01-01,4,Monday,False,True
+2024-01-01 04:51:00,Suspicious Login,Medium,10.0.16.44,File Server,WKS-FIN-03,user030,EDR,Detected,60,70,3,2024-01-01,4,Monday,True,False
+2024-01-01 05:05:00,Phishing Attempt,Low,76.250.97.146,Email Server,WKS-IT-04,user032,SIEM,Blocked,50,70,23,2024-01-01,5,Monday,False,True
+2024-01-01 05:08:00,Port Scan,Low,128.217.107.108,DNS Server,WKS-IT-11,user020,Antivirus,Blocked,94,78,4,2024-01-01,5,Monday,False,True
+2024-01-01 05:29:00,Port Scan,Low,17.134.113.95,Firewall,SRV-DC-02,user036,Firewall,Blocked,58,74,22,2024-01-01,5,Monday,False,True
+2024-01-01 05:39:00,DDoS Attack,High,163.222.166.4,Email Server,SRV-DB-06,user047,SIEM,Blocked,21,91,166,2024-01-01,5,Monday,False,True
+2024-01-01 05:40:00,Port Scan,Low,2.192.105.177,Firewall,SRV-WEB-16,user037,Antivirus,False Positive,84,39,39,2024-01-01,5,Monday,False,False
+2024-01-01 05:44:00,Suspicious Login,Low,60.3.191.49,Workstation,SRV-DC-09,user014,Network Monitor,Detected,47,88,35,2024-01-01,5,Monday,False,False
+2024-01-01 06:03:00,Port Scan,Low,99.67.55.5,Email Server,SRV-MAIL-20,user045,Network Monitor,Detected,97,99,9,2024-01-01,6,Monday,False,False
+2024-01-01 06:09:00,DDoS Attack,High,57.36.6.239,Email Server,WKS-IT-12,user037,Antivirus,Blocked,15,72,152,2024-01-01,6,Monday,False,True
+2024-01-01 06:26:00,Port Scan,Low,10.0.12.125,Email Server,SRV-MAIL-21,sysadmin,Antivirus,Detected,33,94,21,2024-01-01,6,Monday,True,False
+2024-01-01 06:26:00,Phishing Attempt,Medium,102.52.48.17,Email Server,WKS-IT-08,user048,Log Analysis,False Positive,55,59,48,2024-01-01,6,Monday,False,False
+2024-01-01 06:40:00,XSS Attack,High,141.26.82.100,File Server,SRV-DC-07,user009,Antivirus,Blocked,5,94,166,2024-01-01,6,Monday,False,True
+2024-01-01 06:57:00,Port Scan,Low,9.118.86.173,File Server,WKS-HR-09,user015,Antivirus,Blocked,117,70,23,2024-01-01,6,Monday,False,True
+2024-01-01 06:58:00,Malware Detection,High,202.255.190.119,Workstation,WKS-FIN-10,dbadmin,EDR,Quarantined,20,92,176,2024-01-01,6,Monday,False,True
+2024-01-01 07:05:00,Suspicious Login,Low,10.0.16.223,Firewall,WKS-FIN-02,user031,Antivirus,Blocked,50,76,15,2024-01-01,7,Monday,True,True
+2024-01-01 07:13:00,Phishing Attempt,Low,191.40.107.43,Workstation,WKS-FIN-02,user027,Antivirus,Blocked,115,76,49,2024-01-01,7,Monday,False,True
+2024-01-01 07:23:00,Port Scan,Medium,10.0.6.145,Email Server,SRV-MAIL-29,user040,SIEM,False Positive,59,40,30,2024-01-01,7,Monday,True,False
+2024-01-01 07:27:00,Unauthorized Access,High,122.239.139.141,Firewall,WKS-OPS-20,user003,EDR,Blocked,28,96,107,2024-01-01,7,Monday,False,True
+2024-01-01 07:51:00,Port Scan,Low,192.97.255.189,Firewall,WKS-FIN-10,user048,EDR,False Positive,106,47,34,2024-01-01,7,Monday,False,False
+2024-01-01 08:00:00,Malware Detection,High,125.119.162.252,Workstation,WKS-IT-08,user030,Log Analysis,Quarantined,6,98,72,2024-01-01,8,Monday,False,True
+2024-01-01 08:01:00,DDoS Attack,High,185.32.198.49,Web Server,WKS-FIN-06,user025,EDR,Blocked,29,90,22,2024-01-01,8,Monday,False,True
+2024-01-01 08:23:00,Port Scan,Medium,114.193.247.198,VPN Gateway,SRV-DC-26,user020,Log Analysis,Blocked,33,84,11,2024-01-01,8,Monday,False,True
+2024-01-01 08:26:00,Suspicious Login,Low,63.173.234.175,Web Server,WKS-FIN-15,user034,Antivirus,Blocked,89,96,42,2024-01-01,8,Monday,False,True
+2024-01-01 08:32:00,Suspicious Login,Low,10.0.15.226,Workstation,SRV-WEB-08,user012,Log Analysis,False Positive,104,60,45,2024-01-01,8,Monday,True,False
+2024-01-01 08:42:00,Port Scan,Low,10.0.6.93,Firewall,SRV-WEB-27,user021,SIEM,False Positive,33,35,30,2024-01-01,8,Monday,True,False
+2024-01-01 08:48:00,Unauthorized Access,High,68.40.216.161,Database Server,SRV-DB-17,user021,Network Monitor,Blocked,25,99,192,2024-01-01,8,Monday,False,True
+2024-01-01 08:50:00,Port Scan,Medium,10.0.17.226,Database Server,SRV-WEB-08,user046,SIEM,False Positive,55,41,6,2024-01-01,8,Monday,True,False
+2024-01-01 08:55:00,Port Scan,Low,174.101.89.251,Workstation,WKS-FIN-10,user011,SIEM,Blocked,100,82,3,2024-01-01,8,Monday,False,True
+2024-01-01 09:14:00,Phishing Attempt,Low,205.216.244.241,Workstation,SRV-MAIL-25,user010,Antivirus,Blocked,36,83,20,2024-01-01,9,Monday,False,True
+2024-01-01 09:15:00,XSS Attack,High,1.194.94.227,VPN Gateway,SRV-FILE-19,user041,Antivirus,Investigating,8,98,43,2024-01-01,9,Monday,False,False
+2024-01-01 09:36:00,Port Scan,Medium,10.0.10.125,AD Server,SRV-DB-01,user030,SIEM,Detected,46,87,1,2024-01-01,9,Monday,True,False
+2024-01-01 09:43:00,DDoS Attack,High,63.173.234.175,File Server,WKS-IT-08,user043,SIEM,Blocked,19,83,123,2024-01-01,9,Monday,False,True
+2024-01-01 09:59:00,Malware Detection,High,10.0.6.166,Workstation,WKS-IT-11,user018,EDR,Quarantined,25,87,63,2024-01-01,9,Monday,True,True
+2024-01-01 10:07:00,Malware Detection,High,10.0.16.223,Workstation,SRV-MAIL-13,user042,Firewall,Investigating,6,74,18,2024-01-01,10,Monday,True,False
+2024-01-01 10:08:00,Port Scan,Low,135.127.91.143,AD Server,SRV-DB-22,user006,IDS/IPS,Blocked,43,83,12,2024-01-01,10,Monday,False,True
+2024-01-01 10:09:00,Phishing Attempt,Low,2.133.89.105,Workstation,WKS-IT-08,user048,EDR,Blocked,76,99,3,2024-01-01,10,Monday,False,True
+2024-01-01 10:10:00,Malware Detection,High,202.112.117.205,Email Server,WKS-FIN-05,user025,Log Analysis,Investigating,7,94,119,2024-01-01,10,Monday,False,False
+2024-01-01 10:15:00,Port Scan,Low,10.0.6.145,AD Server,WKS-OPS-01,user009,IDS/IPS,False Positive,118,57,18,2024-01-01,10,Monday,True,False
+2024-01-01 10:19:00,File Integrity Violation,Medium,186.68.128.231,Firewall,WKS-IT-04,user014,Network Monitor,Blocked,28,89,4,2024-01-01,10,Monday,False,True
+2024-01-01 10:28:00,Phishing Attempt,Low,11.36.155.20,Workstation,WKS-HR-09,user047,Network Monitor,Blocked,107,99,46,2024-01-01,10,Monday,False,True
+2024-01-01 10:28:00,SQL Injection,Critical,21.195.146.119,Database Server,SRV-DB-22,dbadmin,Firewall,Investigating,5,86,157,2024-01-01,10,Monday,False,False
+2024-01-01 10:33:00,File Integrity Violation,Medium,10.0.3.132,VPN Gateway,WKS-IT-04,user047,Network Monitor,False Positive,46,45,12,2024-01-01,10,Monday,True,False
+2024-01-01 10:33:00,Port Scan,Low,150.129.133.219,AD Server,SRV-MAIL-13,user001,IDS/IPS,Detected,33,84,41,2024-01-01,10,Monday,False,False
+2024-01-01 11:05:00,Data Exfiltration,Critical,185.32.198.49,File Server,WKS-FIN-10,user027,SIEM,Investigating,1,80,99,2024-01-01,11,Monday,False,False
+2024-01-01 11:31:00,Port Scan,Medium,10.0.9.220,File Server,WKS-FIN-15,user019,Firewall,Blocked,19,79,20,2024-01-01,11,Monday,True,True
+2024-01-01 12:10:00,Port Scan,Low,83.56.49.134,DNS Server,WKS-OPS-20,user001,IDS/IPS,Blocked,117,80,22,2024-01-01,12,Monday,False,True
+2024-01-01 12:23:00,Phishing Attempt,Medium,182.29.136.136,Workstation,WKS-OPS-20,user012,Antivirus,False Positive,36,56,22,2024-01-01,12,Monday,False,False
+2024-01-01 12:26:00,Port Scan,Low,179.16.169.21,VPN Gateway,SRV-MAIL-03,user042,Antivirus,Blocked,91,74,41,2024-01-01,12,Monday,False,True
+2024-01-01 12:29:00,DDoS Attack,High,194.244.153.3,DNS Server,SRV-FILE-30,admin,Log Analysis,Blocked,18,99,200,2024-01-01,12,Monday,False,True
+2024-01-01 12:32:00,Phishing Attempt,Low,125.119.162.252,Email Server,WKS-IT-12,user047,Network Monitor,Blocked,70,87,35,2024-01-01,12,Monday,False,True
+2024-01-01 12:43:00,Data Exfiltration,Critical,209.141.115.156,DNS Server,SRV-DB-23,user005,Antivirus,Investigating,5,96,17,2024-01-01,12,Monday,False,False
+2024-01-01 12:56:00,File Integrity Violation,Medium,162.49.230.191,Workstation,SRV-DC-11,user037,EDR,False Positive,39,35,39,2024-01-01,12,Monday,False,False
+2024-01-01 13:03:00,Phishing Attempt,Low,192.175.38.142,Email Server,WKS-IT-16,user003,Firewall,False Positive,82,32,32,2024-01-01,13,Monday,False,False
+2024-01-01 13:10:00,Phishing Attempt,Low,177.83.30.56,Email Server,WKS-OPS-20,user020,Antivirus,False Positive,97,39,12,2024-01-01,13,Monday,False,False
+2024-01-01 13:23:00,Suspicious Login,Medium,209.130.243.215,Web Server,WKS-OPS-20,user013,IDS/IPS,False Positive,43,46,2,2024-01-01,13,Monday,False,False
+2024-01-01 13:25:00,Suspicious Login,Low,124.152.101.93,Email Server,SRV-MAIL-13,user022,SIEM,Detected,97,79,50,2024-01-01,13,Monday,False,False
+2024-01-01 13:28:00,Suspicious Login,Low,10.0.11.185,Database Server,WKS-IT-04,user044,Antivirus,Blocked,56,93,3,2024-01-01,13,Monday,True,True
+2024-01-01 13:30:00,Suspicious Login,Low,173.249.228.228,Workstation,SRV-WEB-08,user001,Firewall,False Positive,35,51,39,2024-01-01,13,Monday,False,False
+2024-01-01 13:30:00,Suspicious Login,Medium,193.65.27.135,VPN Gateway,SRV-MAIL-03,user007,EDR,Blocked,57,93,20,2024-01-01,13,Monday,False,True
+2024-01-01 13:49:00,Suspicious Login,Medium,135.127.91.143,AD Server,WKS-IT-11,user014,Firewall,Blocked,27,76,19,2024-01-01,13,Monday,False,True
+2024-01-01 13:50:00,File Integrity Violation,Medium,48.178.165.188,DNS Server,WKS-OPS-20,user029,Network Monitor,Blocked,22,78,10,2024-01-01,13,Monday,False,True
+2024-01-01 13:55:00,Port Scan,Medium,102.207.102.133,Database Server,SRV-DB-01,user040,EDR,Blocked,47,73,14,2024-01-01,13,Monday,False,True
+2024-01-01 13:56:00,SQL Injection,Critical,106.223.202.64,Database Server,SRV-DB-06,user018,Antivirus,Investigating,12,95,82,2024-01-01,13,Monday,False,False
+2024-01-01 14:09:00,Port Scan,Low,36.60.117.115,Email Server,SRV-WEB-05,user020,EDR,Blocked,73,87,29,2024-01-01,14,Monday,False,True
+2024-01-01 14:56:00,Malware Detection,High,10.0.3.132,Workstation,WKS-HR-09,user044,IDS/IPS,Investigating,8,82,23,2024-01-01,14,Monday,True,False
+2024-01-01 15:03:00,Phishing Attempt,Low,122.239.139.141,Email Server,SRV-MAIL-25,user046,EDR,False Positive,105,50,45,2024-01-01,15,Monday,False,False
+2024-01-01 15:12:00,DDoS Attack,High,199.200.36.140,DNS Server,SRV-MAIL-20,user022,Log Analysis,Quarantined,11,92,181,2024-01-01,15,Monday,False,True
+2024-01-01 15:22:00,Suspicious Login,Medium,83.9.77.13,Email Server,SRV-DB-06,administrator,Log Analysis,Blocked,59,84,7,2024-01-01,15,Monday,False,True
+2024-01-01 15:23:00,Suspicious Login,Low,46.243.160.91,VPN Gateway,WKS-OPS-01,user015,Antivirus,Detected,48,97,40,2024-01-01,15,Monday,False,False
+2024-01-01 15:27:00,XSS Attack,High,147.67.117.209,Firewall,SRV-WEB-12,user045,Network Monitor,Quarantined,15,95,93,2024-01-01,15,Monday,False,True
+2024-01-01 16:07:00,Suspicious Login,Low,216.128.195.213,Web Server,SRV-WEB-05,user031,IDS/IPS,Blocked,74,85,30,2024-01-01,16,Monday,False,True
+2024-01-01 16:13:00,Port Scan,Medium,50.232.206.148,DNS Server,WKS-HR-09,user037,Antivirus,Detected,47,73,26,2024-01-01,16,Monday,False,False
+2024-01-01 16:44:00,Malware Detection,High,220.21.246.96,Workstation,WKS-OPS-19,user020,EDR,Quarantined,19,82,161,2024-01-01,16,Monday,False,True
+2024-01-01 16:45:00,Phishing Attempt,Medium,142.247.91.95,Workstation,WKS-IT-11,user011,SIEM,Blocked,39,72,22,2024-01-01,16,Monday,False,True
+2024-01-01 17:05:00,Phishing Attempt,Low,153.233.222.135,Email Server,WKS-IT-12,admin,Firewall,Detected,99,92,16,2024-01-01,17,Monday,False,False
+2024-01-01 17:06:00,Port Scan,Medium,10.0.16.60,VPN Gateway,SRV-WEB-08,user038,EDR,Blocked,44,80,36,2024-01-01,17,Monday,True,True
+2024-01-01 17:10:00,Phishing Attempt,Low,194.244.153.3,Workstation,WKS-FIN-03,user026,IDS/IPS,False Positive,106,33,44,2024-01-01,17,Monday,False,False
+2024-01-01 17:14:00,Port Scan,Low,144.131.176.6,DNS Server,WKS-FIN-02,user042,Network Monitor,Blocked,37,72,14,2024-01-01,17,Monday,False,True
+2024-01-01 17:42:00,Port Scan,Medium,164.183.234.180,Web Server,WKS-OPS-19,user010,Network Monitor,False Positive,24,44,35,2024-01-01,17,Monday,False,False
+2024-01-01 17:44:00,File Integrity Violation,Medium,21.195.146.119,VPN Gateway,SRV-MAIL-13,user014,Network Monitor,Blocked,35,79,37,2024-01-01,17,Monday,False,True
+2024-01-01 17:47:00,File Integrity Violation,Medium,139.116.45.114,DNS Server,SRV-DB-06,user038,IDS/IPS,Blocked,54,86,26,2024-01-01,17,Monday,False,True
+2024-01-01 17:57:00,Phishing Attempt,Low,63.173.234.175,Workstation,WKS-FIN-05,user036,IDS/IPS,False Positive,30,52,36,2024-01-01,17,Monday,False,False
+2024-01-01 18:10:00,File Integrity Violation,Medium,10.0.3.133,AD Server,SRV-DC-02,user016,SIEM,Detected,59,88,26,2024-01-01,18,Monday,True,False
+2024-01-01 18:13:00,File Integrity Violation,Medium,106.62.179.223,Firewall,SRV-MAIL-25,user028,EDR,False Positive,28,51,12,2024-01-01,18,Monday,False,False
+2024-01-01 18:16:00,Suspicious Login,Low,10.0.4.170,File Server,WKS-FIN-06,user025,Log Analysis,Blocked,76,96,27,2024-01-01,18,Monday,True,True
+2024-01-01 18:26:00,Phishing Attempt,Low,76.174.59.206,Workstation,SRV-MAIL-21,user001,IDS/IPS,Blocked,112,70,10,2024-01-01,18,Monday,False,True
+2024-01-01 18:43:00,Brute Force Attack,Critical,79.187.211.67,Email Server,SRV-DB-06,admin,Network Monitor,Investigating,13,83,126,2024-01-01,18,Monday,False,False
+2024-01-01 18:50:00,DDoS Attack,High,216.128.195.213,Email Server,SRV-FILE-30,user033,SIEM,Quarantined,22,96,125,2024-01-01,18,Monday,False,True
+2024-01-01 19:24:00,DDoS Attack,High,128.217.107.108,File Server,SRV-WEB-12,user028,EDR,Quarantined,5,88,137,2024-01-01,19,Monday,False,True
+2024-01-01 19:34:00,Port Scan,Medium,124.152.101.93,AD Server,SRV-WEB-27,user035,EDR,Blocked,38,71,3,2024-01-01,19,Monday,False,True
+2024-01-01 19:54:00,Port Scan,Low,199.200.36.140,DNS Server,SRV-WEB-08,user038,SIEM,False Positive,118,32,10,2024-01-01,19,Monday,False,False
+2024-01-01 20:28:00,Port Scan,Low,186.68.128.231,AD Server,SRV-FILE-30,user034,IDS/IPS,Blocked,96,98,40,2024-01-01,20,Monday,False,True
+2024-01-01 20:41:00,Suspicious Login,Medium,36.60.117.115,VPN Gateway,WKS-IT-11,user048,Network Monitor,Blocked,57,72,44,2024-01-01,20,Monday,False,True
+2024-01-01 20:45:00,SQL Injection,Critical,216.74.28.69,Database Server,SRV-DB-01,user022,EDR,Blocked,13,70,130,2024-01-01,20,Monday,False,True
+2024-01-01 20:53:00,DDoS Attack,High,164.158.177.124,VPN Gateway,WKS-OPS-07,user047,Firewall,Blocked,18,81,85,2024-01-01,20,Monday,False,True
+2024-01-01 21:10:00,Suspicious Login,Low,10.0.2.43,Web Server,WKS-FIN-15,user039,Network Monitor,Detected,68,93,37,2024-01-01,21,Monday,True,False
+2024-01-01 21:16:00,File Integrity Violation,Medium,10.0.17.36,VPN Gateway,WKS-IT-08,user011,EDR,Detected,18,91,19,2024-01-01,21,Monday,True,False
+2024-01-01 21:19:00,Data Exfiltration,Critical,214.127.182.40,VPN Gateway,SRV-DB-06,user009,EDR,Blocked,2,97,81,2024-01-01,21,Monday,False,True
+2024-01-01 21:20:00,Suspicious Login,Low,10.0.9.55,AD Server,SRV-DC-18,dbadmin,Firewall,Blocked,31,93,8,2024-01-01,21,Monday,True,True
+2024-01-01 21:33:00,Unauthorized Access,High,10.0.6.166,VPN Gateway,SRV-WEB-24,root,Antivirus,Blocked,13,95,189,2024-01-01,21,Monday,True,True
+2024-01-01 21:46:00,Phishing Attempt,Low,121.92.98.230,Workstation,WKS-OPS-19,user034,Log Analysis,False Positive,34,40,6,2024-01-01,21,Monday,False,False
+2024-01-01 21:54:00,Privilege Escalation,Critical,10.0.14.6,VPN Gateway,WKS-OPS-19,root,Log Analysis,Mitigated,7,77,179,2024-01-01,21,Monday,True,True
+2024-01-01 21:55:00,Phishing Attempt,Medium,10.0.2.43,Workstation,WKS-IT-12,user047,Log Analysis,Blocked,37,71,42,2024-01-01,21,Monday,True,True
+2024-01-01 22:05:00,File Integrity Violation,Medium,10.0.13.91,Web Server,SRV-DC-11,user030,SIEM,Detected,45,79,31,2024-01-01,22,Monday,True,False
+2024-01-01 22:12:00,Port Scan,Low,48.178.165.188,File Server,SRV-MAIL-25,user044,Network Monitor,False Positive,79,45,17,2024-01-01,22,Monday,False,False
+2024-01-01 22:15:00,Unauthorized Access,High,76.250.97.146,Firewall,SRV-DB-01,user019,Log Analysis,Quarantined,19,82,183,2024-01-01,22,Monday,False,True
+2024-01-01 22:39:00,File Integrity Violation,Medium,76.250.97.146,Web Server,SRV-DC-07,user035,Network Monitor,False Positive,37,60,28,2024-01-01,22,Monday,False,False
+2024-01-01 22:46:00,Port Scan,Low,200.204.180.172,DNS Server,SRV-DC-18,user018,Log Analysis,Blocked,42,78,42,2024-01-01,22,Monday,False,True
+2024-01-01 22:58:00,DDoS Attack,High,187.120.128.241,File Server,WKS-FIN-17,user044,EDR,Investigating,29,76,143,2024-01-01,22,Monday,False,False
+2024-01-01 23:19:00,XSS Attack,High,128.46.173.239,Email Server,SRV-MAIL-21,user036,IDS/IPS,Investigating,26,70,27,2024-01-01,23,Monday,False,False
+2024-01-01 23:46:00,Suspicious Login,Medium,102.52.48.17,Database Server,WKS-IT-04,user007,Network Monitor,False Positive,43,41,15,2024-01-01,23,Monday,False,False
+2024-01-01 23:48:00,XSS Attack,High,81.211.180.133,File Server,SRV-MAIL-03,user002,EDR,Quarantined,7,71,162,2024-01-01,23,Monday,False,True
+2024-01-01 23:56:00,Port Scan,Medium,10.0.20.2,Database Server,SRV-DB-06,dbadmin,EDR,False Positive,23,42,43,2024-01-01,23,Monday,True,False
+2024-01-01 23:56:00,Unauthorized Access,High,10.0.3.133,Email Server,SRV-DB-17,user019,SIEM,Blocked,26,99,29,2024-01-01,23,Monday,True,True
+2024-01-01 23:57:00,Port Scan,Low,68.40.216.161,AD Server,WKS-OPS-20,user028,Network Monitor,Blocked,115,94,50,2024-01-01,23,Monday,False,True
+2024-01-02 00:40:00,File Integrity Violation,Medium,17.134.113.95,Email Server,WKS-OPS-20,user005,Firewall,Blocked,18,82,25,2024-01-02,0,Tuesday,False,True
+2024-01-02 00:49:00,File Integrity Violation,Medium,10.0.6.194,AD Server,SRV-DB-17,user012,SIEM,False Positive,19,45,13,2024-01-02,0,Tuesday,True,False
+2024-01-02 01:18:00,Port Scan,Low,207.172.215.162,Email Server,WKS-IT-12,user032,IDS/IPS,False Positive,48,47,50,2024-01-02,1,Tuesday,False,False
+2024-01-02 01:50:00,Suspicious Login,Low,151.50.217.35,Database Server,SRV-MAIL-29,user046,Firewall,Blocked,43,71,5,2024-01-02,1,Tuesday,False,True
+2024-01-02 01:56:00,Malware Detection,High,11.36.155.20,Email Server,WKS-OPS-18,user029,IDS/IPS,Blocked,20,74,177,2024-01-02,1,Tuesday,False,True
+2024-01-02 02:06:00,Port Scan,Low,10.0.12.199,Web Server,WKS-OPS-13,user025,Firewall,False Positive,49,52,22,2024-01-02,2,Tuesday,True,False
+2024-01-02 02:40:00,DDoS Attack,High,116.139.251.49,Web Server,WKS-FIN-03,user046,Log Analysis,Blocked,20,85,121,2024-01-02,2,Tuesday,False,True
+2024-01-02 02:49:00,Phishing Attempt,Medium,10.0.5.189,Workstation,SRV-MAIL-03,user025,Network Monitor,Blocked,45,73,37,2024-01-02,2,Tuesday,True,True
+2024-01-02 02:59:00,Port Scan,Low,147.67.117.209,DNS Server,WKS-FIN-14,user020,SIEM,False Positive,37,50,42,2024-01-02,2,Tuesday,False,False
+2024-01-02 03:04:00,Suspicious Login,Medium,3.90.215.128,Workstation,SRV-DB-22,user006,Log Analysis,False Positive,44,54,50,2024-01-02,3,Tuesday,False,False
+2024-01-02 03:19:00,File Integrity Violation,Medium,99.67.55.5,Email Server,WKS-FIN-06,user003,SIEM,Detected,57,76,20,2024-01-02,3,Tuesday,False,False
+2024-01-02 03:20:00,Phishing Attempt,Medium,10.0.13.94,Email Server,WKS-HR-09,user006,Network Monitor,Blocked,43,93,13,2024-01-02,3,Tuesday,True,True
+2024-01-02 03:36:00,Unauthorized Access,High,10.0.9.140,File Server,SRV-DC-02,user047,EDR,Blocked,12,85,109,2024-01-02,3,Tuesday,True,True
+2024-01-02 03:48:00,Suspicious Login,Medium,1.194.94.227,AD Server,WKS-FIN-02,user035,Log Analysis,Blocked,43,70,3,2024-01-02,3,Tuesday,False,True
+2024-01-02 04:02:00,Suspicious Login,Low,10.0.8.218,DNS Server,WKS-FIN-17,user003,SIEM,Detected,45,76,42,2024-01-02,4,Tuesday,True,False
+2024-01-02 04:06:00,DDoS Attack,High,128.46.173.239,Workstation,SRV-FILE-10,user048,EDR,Quarantined,12,99,28,2024-01-02,4,Tuesday,False,True
+2024-01-02 04:09:00,Suspicious Login,Medium,10.0.8.107,VPN Gateway,WKS-IT-12,user002,SIEM,Blocked,54,71,16,2024-01-02,4,Tuesday,True,True
+2024-01-02 04:15:00,Port Scan,Low,10.0.3.132,Web Server,SRV-WEB-12,user041,IDS/IPS,Blocked,69,96,7,2024-01-02,4,Tuesday,True,True
+2024-01-02 04:18:00,Phishing Attempt,Medium,10.0.6.133,Workstation,WKS-OPS-20,administrator,IDS/IPS,False Positive,22,45,39,2024-01-02,4,Tuesday,True,False
+2024-01-02 04:28:00,Port Scan,Medium,10.0.15.41,File Server,SRV-DB-28,user022,Log Analysis,Blocked,58,82,21,2024-01-02,4,Tuesday,True,True
+2024-01-02 04:40:00,Data Exfiltration,Critical,166.78.54.33,Workstation,SRV-DC-09,user021,Log Analysis,Mitigated,13,76,21,2024-01-02,4,Tuesday,False,True
+2024-01-02 04:41:00,Port Scan,Medium,205.216.244.241,Database Server,SRV-WEB-08,user018,Antivirus,False Positive,41,35,45,2024-01-02,4,Tuesday,False,False
+2024-01-02 04:42:00,File Integrity Violation,Medium,34.91.16.52,Email Server,SRV-MAIL-29,user016,EDR,Blocked,17,74,7,2024-01-02,4,Tuesday,False,True
+2024-01-02 04:59:00,Port Scan,Low,162.49.230.191,Email Server,SRV-DC-02,user032,IDS/IPS,False Positive,30,30,12,2024-01-02,4,Tuesday,False,False
+2024-01-02 05:06:00,Phishing Attempt,Low,2.133.89.105,Email Server,WKS-IT-16,root,Log Analysis,Blocked,90,92,9,2024-01-02,5,Tuesday,False,True
+2024-01-02 05:07:00,Phishing Attempt,Low,10.0.11.185,Email Server,WKS-FIN-10,user029,SIEM,Blocked,60,75,40,2024-01-02,5,Tuesday,True,True
+2024-01-02 05:17:00,Malware Detection,High,10.0.3.56,Email Server,WKS-OPS-13,user006,Network Monitor,Quarantined,30,79,99,2024-01-02,5,Tuesday,True,True
+2024-01-02 05:23:00,Phishing Attempt,Medium,10.0.18.28,Workstation,SRV-MAIL-29,user008,EDR,Blocked,21,89,24,2024-01-02,5,Tuesday,True,True
+2024-01-02 05:27:00,Port Scan,Medium,116.139.251.49,File Server,SRV-DC-18,user004,Antivirus,Blocked,22,95,10,2024-01-02,5,Tuesday,False,True
+2024-01-02 05:36:00,Port Scan,Low,24.77.7.127,VPN Gateway,SRV-WEB-12,user011,Network Monitor,Blocked,35,71,42,2024-01-02,5,Tuesday,False,True
+2024-01-02 05:58:00,Suspicious Login,Low,2.133.89.105,File Server,SRV-DB-28,user017,Firewall,False Positive,108,55,49,2024-01-02,5,Tuesday,False,False
+2024-01-02 06:08:00,Phishing Attempt,Medium,10.0.19.188,Workstation,WKS-FIN-17,user004,EDR,Blocked,26,75,2,2024-01-02,6,Tuesday,True,True
+2024-01-02 06:47:00,Suspicious Login,Low,128.46.173.239,Database Server,SRV-WEB-05,user016,Network Monitor,False Positive,86,48,38,2024-01-02,6,Tuesday,False,False
+2024-01-02 06:48:00,File Integrity Violation,Medium,100.158.117.64,File Server,WKS-OPS-18,user044,Firewall,Detected,29,94,8,2024-01-02,6,Tuesday,False,False
+2024-01-02 06:59:00,File Integrity Violation,Medium,2.192.105.177,Database Server,SRV-WEB-16,user048,SIEM,Blocked,27,82,15,2024-01-02,6,Tuesday,False,True
+2024-01-02 07:20:00,Phishing Attempt,Low,184.224.4.60,Email Server,SRV-MAIL-13,user028,Antivirus,False Positive,57,59,40,2024-01-02,7,Tuesday,False,False
+2024-01-02 07:28:00,Suspicious Login,Low,10.0.10.243,Firewall,SRV-WEB-24,user009,SIEM,False Positive,54,50,23,2024-01-02,7,Tuesday,True,False
+2024-01-02 07:31:00,SQL Injection,Critical,4.35.46.141,Database Server,SRV-DB-06,user009,IDS/IPS,Mitigated,12,88,25,2024-01-02,7,Tuesday,False,True
+2024-01-02 07:37:00,Suspicious Login,Low,10.0.6.93,Database Server,SRV-FILE-30,user030,SIEM,False Positive,51,54,22,2024-01-02,7,Tuesday,True,False
+2024-01-02 07:37:00,Port Scan,Medium,118.14.246.30,Email Server,WKS-IT-11,user040,Antivirus,False Positive,51,47,15,2024-01-02,7,Tuesday,False,False
+2024-01-02 07:37:00,Data Exfiltration,Critical,106.62.179.223,Workstation,WKS-FIN-02,user014,EDR,Investigating,8,96,128,2024-01-02,7,Tuesday,False,False
+2024-01-02 07:42:00,SQL Injection,Critical,185.220.102.232,Database Server,SRV-DB-23,user028,Network Monitor,Blocked,14,77,73,2024-01-02,7,Tuesday,False,True
+2024-01-02 07:53:00,Suspicious Login,Low,139.116.45.114,File Server,WKS-IT-08,user010,EDR,Blocked,30,83,3,2024-01-02,7,Tuesday,False,True
+2024-01-02 08:00:00,Phishing Attempt,Low,27.144.137.33,Workstation,WKS-OPS-07,user034,SIEM,Blocked,91,95,45,2024-01-02,8,Tuesday,False,True
+2024-01-02 08:03:00,Phishing Attempt,Low,42.199.193.57,Email Server,WKS-OPS-01,user006,EDR,False Positive,31,52,47,2024-01-02,8,Tuesday,False,False
+2024-01-02 08:12:00,Suspicious Login,Low,151.50.217.35,Email Server,SRV-DB-23,user019,Antivirus,Blocked,112,72,2,2024-01-02,8,Tuesday,False,True
+2024-01-02 08:21:00,DDoS Attack,High,11.243.79.96,AD Server,SRV-DC-11,user046,SIEM,Blocked,23,93,159,2024-01-02,8,Tuesday,False,True
+2024-01-02 08:32:00,Malware Detection,High,68.40.216.161,Email Server,WKS-OPS-18,user009,Log Analysis,Blocked,27,82,57,2024-01-02,8,Tuesday,False,True
+2024-01-02 09:04:00,Suspicious Login,Low,116.139.251.49,Web Server,WKS-IT-11,user005,SIEM,False Positive,118,40,34,2024-01-02,9,Tuesday,False,False
+2024-01-02 09:22:00,Suspicious Login,Medium,118.14.246.30,Firewall,WKS-OPS-19,user018,Network Monitor,Detected,54,87,37,2024-01-02,9,Tuesday,False,False
+2024-01-02 09:29:00,Port Scan,Medium,10.0.12.60,DNS Server,WKS-OPS-18,user004,EDR,Detected,58,81,4,2024-01-02,9,Tuesday,True,False
+2024-01-02 09:39:00,Phishing Attempt,Low,174.101.89.251,Email Server,WKS-IT-08,user040,IDS/IPS,Blocked,76,81,12,2024-01-02,9,Tuesday,False,True
+2024-01-02 09:42:00,Malware Detection,High,57.36.6.239,Workstation,SRV-MAIL-21,user022,Antivirus,Investigating,22,73,176,2024-01-02,9,Tuesday,False,False
+2024-01-02 09:51:00,Brute Force Attack,Critical,164.183.234.180,File Server,WKS-OPS-19,administrator,Log Analysis,Mitigated,4,80,100,2024-01-02,9,Tuesday,False,True
+2024-01-02 09:53:00,Suspicious Login,Low,14.111.57.61,Firewall,SRV-DC-18,user004,IDS/IPS,False Positive,77,41,29,2024-01-02,9,Tuesday,False,False
+2024-01-02 09:56:00,Suspicious Login,Low,124.152.101.93,Workstation,SRV-WEB-08,user031,Network Monitor,Detected,98,91,35,2024-01-02,9,Tuesday,False,False
+2024-01-02 10:00:00,XSS Attack,High,166.202.138.228,DNS Server,WKS-FIN-14,user045,Log Analysis,Blocked,7,76,127,2024-01-02,10,Tuesday,False,True
+2024-01-02 10:01:00,Malware Detection,High,10.0.12.60,Email Server,SRV-MAIL-25,user019,IDS/IPS,Quarantined,8,75,80,2024-01-02,10,Tuesday,True,True
+2024-01-02 10:18:00,Phishing Attempt,Low,10.0.16.123,Email Server,SRV-MAIL-21,user014,EDR,Detected,110,70,19,2024-01-02,10,Tuesday,True,False
+2024-01-02 10:29:00,Phishing Attempt,Medium,5.186.122.83,Workstation,WKS-HR-09,user023,SIEM,Detected,43,93,42,2024-01-02,10,Tuesday,False,False
+2024-01-02 10:36:00,Phishing Attempt,Low,114.193.247.198,Workstation,SRV-MAIL-15,user002,Log Analysis,Detected,59,96,34,2024-01-02,10,Tuesday,False,False
+2024-01-02 10:39:00,Port Scan,Low,205.216.244.241,Firewall,WKS-IT-08,user022,Network Monitor,Blocked,112,95,21,2024-01-02,10,Tuesday,False,True
+2024-01-02 10:42:00,DDoS Attack,High,184.224.4.60,Workstation,WKS-FIN-06,user029,SIEM,Blocked,14,88,43,2024-01-02,10,Tuesday,False,True
+2024-01-02 11:03:00,Suspicious Login,Low,10.0.6.133,AD Server,SRV-MAIL-15,user031,Firewall,Detected,66,94,4,2024-01-02,11,Tuesday,True,False
+2024-01-02 11:11:00,Privilege Escalation,Critical,128.217.107.108,AD Server,SRV-FILE-30,admin,EDR,Mitigated,15,75,192,2024-01-02,11,Tuesday,False,True
+2024-01-02 11:12:00,File Integrity Violation,Medium,10.0.15.156,Email Server,WKS-IT-16,user045,Network Monitor,Blocked,24,75,16,2024-01-02,11,Tuesday,True,True
+2024-01-02 11:17:00,Phishing Attempt,Low,10.0.13.58,Email Server,WKS-IT-12,user009,SIEM,Blocked,63,81,12,2024-01-02,11,Tuesday,True,True
+2024-01-02 11:22:00,Port Scan,Medium,57.36.6.239,Web Server,WKS-OPS-13,user021,Firewall,False Positive,24,41,29,2024-01-02,11,Tuesday,False,False
+2024-01-02 11:22:00,Unauthorized Access,High,120.140.82.18,AD Server,SRV-WEB-08,user002,SIEM,Quarantined,20,94,47,2024-01-02,11,Tuesday,False,True
+2024-01-02 11:39:00,Suspicious Login,Low,214.127.182.40,Email Server,SRV-DB-01,user048,EDR,Blocked,94,80,42,2024-01-02,11,Tuesday,False,True
+2024-01-02 11:42:00,Port Scan,Low,118.14.246.30,VPN Gateway,SRV-FILE-19,user049,EDR,False Positive,115,34,37,2024-01-02,11,Tuesday,False,False
+2024-01-02 11:44:00,Phishing Attempt,Medium,221.89.234.250,Workstation,WKS-FIN-17,user031,IDS/IPS,Detected,23,91,36,2024-01-02,11,Tuesday,False,False
+2024-01-02 11:56:00,Phishing Attempt,Low,192.175.38.142,Workstation,WKS-FIN-06,user040,Log Analysis,Blocked,58,84,23,2024-01-02,11,Tuesday,False,True
+2024-01-02 12:07:00,Phishing Attempt,Low,159.161.252.230,Workstation,WKS-OPS-13,user042,Antivirus,False Positive,104,46,15,2024-01-02,12,Tuesday,False,False
+2024-01-02 12:26:00,File Integrity Violation,Medium,197.93.135.43,Web Server,SRV-DB-06,user035,Log Analysis,Blocked,43,91,43,2024-01-02,12,Tuesday,False,True
+2024-01-02 12:29:00,Phishing Attempt,Low,198.45.127.41,Email Server,SRV-MAIL-29,user032,Firewall,False Positive,107,49,33,2024-01-02,12,
